@@ -19,7 +19,7 @@ Contributors are requested to make table for each domain with **method/family**,
 
 | Method/Family | Paper | Code | Report |
 |---------------|-------|------|--------|
-| Decoder-Only Transformer | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | [code](./DecoderOnlyTransformer) |
+| Decoder-Only Transformer | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | [code](./DecoderOnlyTransformer) | Coming Soon ⏳|
 
 ### Explainers and Visualizations
 
@@ -27,6 +27,7 @@ Contributors are requested to make table for each domain with **method/family**,
 |---------------|-------|------|--------|
 | Self-Attention (Manim animation) | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | [code](./AttentionExplained) | [storyboard](./AttentionExplained/STORYBOARD.md) |
 | e-means | [e-means: outperforming k-means](https://arxiv.org/pdf/2611.09501v1#page=3.18) | [code](https://github.com/AbhinandanMandal/BlueprintML/tree/master/e_means) | [Technical Report](https://github.com/AbhinandanMandal/ML-Whitepapers)|
+| Concept Bottleneck Models | [Original Paper](https://arxiv.org/pdf/2007.04612) | [Code](https://github.com/AbhinandanMandal/BlueprintML/tree/master/CBM) | Coming Soon ⏳ |
 
 ### Transformer Architecture
 | Method/Family | Paper | Code | Report |
