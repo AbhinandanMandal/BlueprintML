@@ -120,7 +120,17 @@ appropriately and respect the licences and usage terms of any
 third-party code or data used in an implementation.
 
 ## Maintained by
-[![Maintained by Abhinandan Mandal](https://img.shields.io/badge/GitHub-Abhinandan%20Mandal-181717?logo=github)](https://github.com/AbhinandanMandal)
+<table>
+<tr>
+    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
+        <a href=https://sites.google.com/view/abhinandanmandal/home>
+            <img src="./assets/Abhinandan.jpg" width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Abhinandan Mandal/>
+            <br />
+            <sub style="font-size:14px"><b>Abhinandan Mandal</b></sub>
+        </a>
+    </td>
+</tr>
+</table>
 
 
 
